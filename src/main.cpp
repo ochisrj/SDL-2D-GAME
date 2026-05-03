@@ -14,7 +14,7 @@ int main(int argc, char* argv[]) {
         return 1;
     }
 
-    SDL_Delay(3000); // แสดงหน้าต่างค้างไว้ 3 วินาที
+    SDL_Delay(3000); 
     SDL_DestroyWindow(window);
     SDL_Quit();
 
